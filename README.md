@@ -2,6 +2,13 @@
 
 This repository contains the supplementary materials for the paper titled **"LLM-Based Agent Assessment for Supporting Quiz Correction in Learning by Quiz Creation"** submitted to the 34th International Conference on Computers in Education (ICCE 2026).
 
+## ICCE 2026 Presentation and Paper
+
+For conference attendees visiting from the presentation QR code, the final materials are available here:
+
+- [Presentation slides (PDF)](presentation-materials/ICCE2026_presentation_slides.pdf)
+- [Conference paper (PDF)](presentation-materials/ICCE2026_paper.pdf)
+
 ## Overview
 
 Problem posing is a well-established learning activity that fosters deep conceptual understanding. However, providing immediate, personalized, and scalable feedback on learner-generated questions poses a significant challenge. 
@@ -29,6 +36,10 @@ If you reference this work or use the supplementary materials, please cite as fo
 ```text
 ICCE2026-Agent-Assessment/
 ├── README.md
+├── presentation-materials/
+│   ├── README.md                            # ICCE 2026 slides and conference paper
+│   ├── ICCE2026_paper.pdf
+│   └── ICCE2026_presentation_slides.pdf
 ├── prompts/
 │   └── Systemprompt for Assessment Agent.txt   # System prompt for LLM agent assessment
 ├── protocols/
